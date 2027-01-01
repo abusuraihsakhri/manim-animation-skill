@@ -1,0 +1,16 @@
+/Packages/
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+.env
+/Input/
+/Cache/
+/QC/
+/Final/
+/Alignment/
+/script.txt
+/voiceover.*
+*.wav
+*.mp3
+*.mp4

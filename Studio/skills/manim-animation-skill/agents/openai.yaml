@@ -1,0 +1,4 @@
+interface:
+  display_name: "manim-animation skill"
+  short_description: "Turn a script and voiceover into a checked Manim video"
+  default_prompt: "Use $manim-animation-skill to create an animated video from my script and voiceover and check all twenty gates."

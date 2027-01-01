@@ -1,0 +1,30 @@
+{
+  "EBGaramond.ttf": {
+    "google_fonts_path": "ofl/ebgaramond/EBGaramond[wght].ttf",
+    "original_sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027"
+  },
+  "Inter.ttf": {
+    "google_fonts_path": "ofl/inter/Inter[opsz,wght].ttf",
+    "original_sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+  },
+  "JetBrainsMono.ttf": {
+    "google_fonts_path": "ofl/jetbrainsmono/JetBrainsMono[wght].ttf",
+    "original_sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda"
+  },
+  "Kalam-Bold.ttf": {
+    "google_fonts_path": "ofl/kalam/Kalam-Bold.ttf",
+    "original_sha256": "2f6576601db015d4f6c08678120277fc8510b98c06e932ce7a6a9cbff4cbdded"
+  },
+  "Kalam-Regular.ttf": {
+    "google_fonts_path": "ofl/kalam/Kalam-Regular.ttf",
+    "original_sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b"
+  },
+  "STIXTwoText-Italic.ttf": {
+    "google_fonts_path": "ofl/stixtwotext/STIXTwoText-Italic[wght].ttf",
+    "original_sha256": "88c0e2e316eaff56eddc9e51e4850317e2a1e490bbf758b2dec4793aedba9c74"
+  },
+  "STIXTwoText.ttf": {
+    "google_fonts_path": "ofl/stixtwotext/STIXTwoText[wght].ttf",
+    "original_sha256": "7962b8b7811e6a896c9a91a0bccbb5241047770eb24d4997c5cb5fe21d5c0df2"
+  }
+}
