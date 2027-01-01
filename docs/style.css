@@ -67,6 +67,18 @@ nav a:hover, footer a:hover { color: var(--rust); }
 .dark:hover { background: #364748; }
 .primary { color: white; background: var(--rust); }
 .primary:hover { background: #963315; }
+.intro { container-type: inline-size; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.buy { background: #ffdfb7; color: var(--ink); }
+.buy:hover { background: #ffbf7a; }
+@container (max-width: 425px) {
+  .hero-actions { gap: .55rem; }
+  .hero-actions .button { padding-inline: .85rem; font-size: .91rem; gap: .46rem; }
+  .starter { display: none; }
+}
+@container (max-width: 326px) {
+  .hero-actions .button { padding-inline: .56rem; font-size: .84rem; gap: .35rem; }
+}
 .hero, .guide, .split { display: grid; grid-template-columns: 44% 51%; gap: 5%; }
 .hero { align-items: center; padding-block: clamp(64px, 6.25vw, 96px); }
 h1, h2 { font-family: var(--serif); letter-spacing: -.045em; font-weight: 535; text-wrap: balance; }
