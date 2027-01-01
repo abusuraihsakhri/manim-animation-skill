@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=starter-2">
+  <link rel="stylesheet" href="style.css?v=starter-3">
   <script src="site.js?v=starter-2" defer></script>
 </head>
 <body>
@@ -52,7 +52,7 @@
             <a class="button primary" href="https://github.com/abusuraihsakhri/manim-animation-skill/releases/latest/download/manim-animation-skill-portable.zip" download>
               <svg aria-hidden="true"><use href="#download"/></svg><span>Download <span class="starter">starter </span>ZIP</span>
             </a>
-            <p class="meta">Free <span>·</span> 4 MB <span>·</span> v1.0.0</p>
+            <button class="button starter-copy" data-copy="setup-prompt" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy starter prompt</span></button>
           </div>
           <a class="book-preview" href="https://www.amazon.com/Practical-Guide-Making-Mathematical-Animations-ebook/dp/B0HVC4TZKZ?th=1">
             <img src="assets/manim-book.jpg" width="1600" height="2560" alt="">
@@ -61,13 +61,12 @@
           </a>
         </div>
         <div class="setup">
-          <p><strong>The starter ZIP includes</strong> the AI skill, six Python scripts, five font families, two example animations and a guide to 20 quality checks.</p>
-          <p>Unzip it and open the folder containing <code>README.md</code> in Codex or Claude Code. Paste the setup prompt there to install and check the tools.</p>
+          <p><strong>Unzip the download</strong> and open the folder containing <code>README.md</code> in Codex or Claude Code. Paste the starter prompt there. Your agent will set up the tools and ask for your script and recording.</p>
+          <p>The free 4 MB ZIP includes the AI skill, six Python scripts, five font families, two example animations and a guide to 20 quality checks.</p>
           <div class="setup-tools">
-            <button class="copy" data-copy="setup-prompt" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy setup prompt</span></button>
             <details>
-              <summary>View prompt</summary>
-              <p id="setup-prompt">Read manim-animation-skill/SKILL.md and its production guide. Set up the skill in this folder using an isolated Python environment. Check for Manim, FFmpeg, FFprobe and the tools for equations. Install missing dependencies, run the studio.py doctor check and tell me where to put my script and voiceover. Stop after setup.</p>
+              <summary>View starter prompt</summary>
+              <p id="setup-prompt">Read manim-animation-skill/SKILL.md and its production guide. Set up the skill in an isolated Python environment, install the required tools and run the studio.py doctor check. Look for script.txt and voiceover.wav or voiceover.mp3 beside README.md. If either is missing, tell me where to add it and wait for me. Once both are ready, create a narrated Manim lesson in a new folder. Show me the preview, run the quality checks and tell me where to find the video, subtitles and chapters.</p>
             </details>
           </div>
         </div>
@@ -104,11 +103,11 @@
         <div class="guide">
           <ol>
             <li><h3>Set up the skill once</h3>
-              <p>Use the <a href="#title">starter ZIP and setup prompt above</a>. Your agent will check the tools and may ask to install them. The first English recording also needs a speech model of about 360 MB.</p></li>
+              <p>Use the <a href="#title">starter ZIP and starter prompt above</a>. Your agent will check the tools and may ask to install them. The first English recording also needs a speech model of about 360 MB.</p></li>
             <li><h3>Add your script and recording</h3>
               <p>Place <code>script.txt</code> and <code>voiceover.wav</code> beside the README. You can also use <code>voiceover.mp3</code>. For a first test, try 20–30 seconds of spoken English.</p></li>
-            <li><h3>Paste the video prompt into your agent</h3>
-              <p>Let it set up the tools and build your preview. Check that the animation follows your voice, then finish the review with your agent.</p></li>
+            <li><h3>Review your preview</h3>
+              <p>Tell your agent when the files are ready. Check that the animation follows your voice, then finish the review with your agent. For future lessons, use the video prompt.</p></li>
           </ol>
           <div class="guide-tools">
             <div class="snippet">

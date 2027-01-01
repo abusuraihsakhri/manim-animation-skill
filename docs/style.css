@@ -69,7 +69,10 @@ nav a:hover, footer a:hover { color: var(--rust); }
 .primary:hover { background: #963315; }
 .intro { container-type: inline-size; }
 .hero-actions { display: flex; align-items: center; gap: clamp(1rem, 7cqi, 2.5rem); }
-.starter-download { flex: none; }
+.starter-download { display: grid; gap: .55rem; flex: none; }
+.starter-download .button { width: 100%; }
+.starter-copy { color: var(--rust); background: #f9e8dd; }
+.starter-copy:hover { background: #f5d8c5; }
 .book-preview {
   display: flex;
   align-items: center;
@@ -94,6 +97,8 @@ nav a:hover, footer a:hover { color: var(--rust); }
 }
 @container (max-width: 430px) {
   .hero-actions .button { padding-inline: .85rem; font-size: .91rem; gap: .46rem; }
+  .hero-actions .starter-copy { font-size: .84rem; padding-inline: .55rem; }
+  .starter-copy svg { display: none; }
   .starter { display: none; }
 }
 @container (max-width: 340px) {
@@ -110,22 +115,15 @@ h1 { font-size: clamp(3.4rem, 5.95vw, 5.25rem); line-height: .99; }
 em { font-weight: 480; color: var(--rust); }
 p, blockquote { color: var(--muted); }
 .intro > p:first-of-type { font-size: clamp(1rem, 1.29vw, 1.13rem); max-width: 44ch; margin: 1.3rem 0 1.55rem; line-height: 1.6; }
-.meta { font-size: .84rem; margin-top: .82rem; }
-.meta span { padding: 0 .38rem; }
 .setup { margin-top: 1.65rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
 .setup p { font-size: .935rem; line-height: 1.55; }
 .setup strong { color: var(--ink); font-weight: 640; }
 .setup p + p { margin-top: .55rem; }
-.setup-tools { position: relative; margin-top: .8rem; }
-.setup-tools .copy { position: absolute; left: 0; top: 0; background: #f9e8dd; border-radius: 7px; padding: 0 .9rem; }
+.setup-tools { margin-top: .35rem; }
 .setup-tools details { border: 0; padding-bottom: 0; }
-.setup-tools summary { width: fit-content; margin-left: auto; min-height: 44px; padding: 0; font-size: .855rem; gap: .5rem; }
+.setup-tools summary { width: fit-content; min-height: 44px; padding: 0; font-size: .855rem; gap: .5rem; }
 .setup-tools summary::after { font-size: 1.1rem; }
 #setup-prompt { padding-top: 1rem; overflow-wrap: anywhere; }
-@container (max-width: 355px) {
-  .setup-tools .copy { padding: 0 .55rem; font-size: .8rem; }
-  .setup-tools summary { font-size: .8rem; gap: .25rem; }
-}
 .course-link { display: flex; gap: .85rem; align-items: center; text-decoration: none; font-weight: 600; line-height: 1.4; margin-top: 1.35rem; padding-top: 1.3rem; border-top: 1px solid var(--line); }
 .course-link .youtube { width: 2rem; height: 1.5rem; stroke: none; }
 .course-link small { display: block; font-size: .865rem; color: var(--muted); font-weight: 440; margin-top: .2rem; }
