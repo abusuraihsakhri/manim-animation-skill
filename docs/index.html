@@ -14,8 +14,9 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=starter-3">
-  <script src="site.js?v=starter-2" defer></script>
+  <link rel="stylesheet" href="style.css?v=single-1">
+  <noscript><style>#setup-prompt[hidden] { display: block !important; }</style></noscript>
+  <script src="site.js?v=single-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +47,7 @@
     <section class="wrap hero" aria-labelledby="title">
       <div class="intro">
         <h1 id="title">Animate maths<br><em>with your voice.</em></h1>
-        <p>Turn a script and a voice recording into a Manim video with animations, captions and chapters timed to your words.</p>
+        <p>Download the ZIP. Open your AI agent in the same folder. Paste the starter prompt.</p>
         <div class="hero-actions">
           <div class="starter-download">
             <a class="button primary" href="https://github.com/abusuraihsakhri/manim-animation-skill/releases/latest/download/manim-animation-skill-portable.zip" download>
@@ -60,18 +61,14 @@
             <span class="sr">A Practical Guide to Making Mathematical Animations with Manim on Amazon</span>
           </a>
         </div>
-        <div class="setup">
-          <p><strong>Unzip the download</strong> and open the folder containing <code>README.md</code> in Codex or Claude Code. Paste the starter prompt there. Your agent will set up the tools and ask for your script and recording.</p>
-          <p>The free 4 MB ZIP includes the AI skill, six Python scripts, five font families, two example animations and a guide to 20 quality checks.</p>
-          <div class="setup-tools">
-            <details>
-              <summary>View starter prompt</summary>
-              <p id="setup-prompt">Read manim-animation-skill/SKILL.md and its production guide. Set up the skill in an isolated Python environment, install the required tools and run the studio.py doctor check. Look for script.txt and voiceover.wav or voiceover.mp3 beside README.md. If either is missing, tell me where to add it and wait for me. Once both are ready, create a narrated Manim lesson in a new folder. Show me the preview, run the quality checks and tell me where to find the video, subtitles and chapters.</p>
-            </details>
-          </div>
-        </div>
+        <p id="setup-prompt" hidden>Find the most recent manim-animation-skill-portable.zip in this folder, including numbered copies. Extract it into a new folder without overwriting existing files. If the ZIP is missing, ask me for its location. Work inside the new folder. Read manim-animation-skill/SKILL.md and its production guide. Set up the tools in an isolated Python environment. Ask me for my script and voiceover. Use them to create a new Manim lesson, run the doctor check and follow all 20 quality checks. Show me the preview and flag anything that needs my review. Release only when all checks pass and give me the paths to the video, subtitles, chapters and quality report.</p>
       </div>
       <div class="examples">
+        <a class="course-link" href="https://youtu.be/LQUbjR-_hHI">
+          <svg class="youtube" viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="2" width="30" height="20" rx="6" fill="#d82118"/><path d="M13 7v10l8-5z" fill="white"/></svg>
+          <span>Watch the full course on YouTube<small>The Math Behind AI — From Zero to Neural Networks</small></span>
+          <svg aria-hidden="true"><use href="#open"/></svg>
+        </a>
         <div class="player">
           <video preload="metadata" muted playsinline controls poster="assets/slopes.jpg" src="assets/slopes.mp4" aria-label="Three tangents to a parabola have slopes of minus four, zero and four."></video>
           <div class="controls" hidden>
@@ -89,11 +86,6 @@
           </div>
           <noscript><a href="assets/projection.mp4">Watch projection</a></noscript>
         </div>
-        <a class="course-link" href="https://youtu.be/LQUbjR-_hHI">
-          <svg class="youtube" viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="2" width="30" height="20" rx="6" fill="#d82118"/><path d="M13 7v10l8-5z" fill="white"/></svg>
-          <span>Watch the full course on YouTube<small>The Math Behind AI — From Zero to Neural Networks</small></span>
-          <svg aria-hidden="true"><use href="#open"/></svg>
-        </a>
       </div>
     </section>
 
@@ -102,12 +94,12 @@
         <h2 id="first">Make your first video</h2>
         <div class="guide">
           <ol>
-            <li><h3>Set up the skill once</h3>
-              <p>Use the <a href="#title">starter ZIP and starter prompt above</a>. Your agent will check the tools and may ask to install them. The first English recording also needs a speech model of about 360 MB.</p></li>
-            <li><h3>Add your script and recording</h3>
-              <p>Place <code>script.txt</code> and <code>voiceover.wav</code> beside the README. You can also use <code>voiceover.mp3</code>. For a first test, try 20–30 seconds of spoken English.</p></li>
-            <li><h3>Review your preview</h3>
-              <p>Tell your agent when the files are ready. Check that the animation follows your voice, then finish the review with your agent. For future lessons, use the video prompt.</p></li>
+            <li><h3>Download the starter ZIP</h3>
+              <p>Save it in a folder where you want to work.</p></li>
+            <li><h3>Open your agent there</h3>
+              <p>Open that folder in Codex, Claude Code or another coding agent.</p></li>
+            <li><h3>Paste the starter prompt</h3>
+              <p>Choose <strong>Copy starter prompt</strong> on the home screen and paste it into your agent. It will unzip the file, set up the tools and ask for your script and voiceover.</p></li>
           </ol>
           <div class="guide-tools">
             <div class="snippet">
@@ -137,7 +129,7 @@
 
     <section class="wrap split" id="plugins" aria-labelledby="optional">
       <div><h2 id="optional">Optional plugins</h2>
-        <p>Prefer to install the skill in your agent? Choose one plugin and unzip it. Keep the hidden folders. Open a terminal in the folder containing the README.</p>
+        <p>Choose one plugin and unzip it. Keep the hidden folders. Open a terminal in the extracted folder.</p>
       </div>
       <div class="plugin-list">
         <details>
@@ -175,7 +167,6 @@ codex plugin add manim-animation-skill@animation-tools</pre>
   </main>
   <footer class="wrap">
     <span>manim-animation skill · <a href="license.txt">MIT License</a></span>
-    <a href="#top">Back to top ↑</a>
   </footer>
   <span class="sr" id="status" role="status"></span>
 </body>

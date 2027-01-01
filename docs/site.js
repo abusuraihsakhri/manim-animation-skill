@@ -99,6 +99,31 @@ document.addEventListener("fullscreenchange", () => {
   full.setAttribute("aria-label", document.fullscreenElement ? "Exit fullscreen" : "Enter fullscreen");
 });
 
+// Keep the sections available as ordinary links when dialogs aren't supported.
+if (typeof HTMLDialogElement !== "undefined") {
+  for (const link of document.querySelectorAll("nav a[href^='#']")) {
+    const section = document.querySelector(link.hash);
+    const panel = document.createElement("dialog");
+    panel.setAttribute("aria-labelledby", section.getAttribute("aria-labelledby"));
+    const close = document.createElement("button");
+    close.className = "panel-close";
+    close.setAttribute("aria-label", "Close " + link.textContent);
+    close.textContent = "×";
+    close.addEventListener("click", () => panel.close());
+    section.before(panel);
+    panel.append(close, section);
+    link.setAttribute("aria-haspopup", "dialog");
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      panel.showModal();
+    });
+    if (location.hash === link.hash) panel.showModal();
+    panel.addEventListener("close", () => {
+      if (location.hash === link.hash) history.replaceState(null, "", location.pathname + location.search);
+    });
+  }
+}
+
 for (const button of document.querySelectorAll("[data-copy]")) {
   const source = document.getElementById(button.dataset.copy);
   const caption = button.querySelector("span");
@@ -115,6 +140,8 @@ for (const button of document.querySelectorAll("[data-copy]")) {
     } catch {
       const details = source.closest("details");
       if (details) details.open = true;
+      source.hidden = false;
+      source.scrollIntoView({block: "nearest"});
       const selection = window.getSelection();
       selection.selectAllChildren(source);
       caption.textContent = "Text selected";
