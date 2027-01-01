@@ -113,6 +113,8 @@ for (const button of document.querySelectorAll("[data-copy]")) {
       caption.textContent = "Copied!";
       status.textContent = "Copied to clipboard.";
     } catch {
+      const details = source.closest("details");
+      if (details) details.open = true;
       const selection = window.getSelection();
       selection.selectAllChildren(source);
       caption.textContent = "Text selected";

@@ -14,8 +14,8 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=book-cover-1">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=starter-2">
+  <script src="site.js?v=starter-2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +46,7 @@
     <section class="wrap hero" aria-labelledby="title">
       <div class="intro">
         <h1 id="title">Animate maths<br><em>with your voice.</em></h1>
-        <p>Give your AI coding agent a script and a voice recording. It creates a Manim video with animations, captions and chapters timed to your words.</p>
+        <p>Turn a script and a voice recording into a Manim video with animations, captions and chapters timed to your words.</p>
         <div class="hero-actions">
           <div class="starter-download">
             <a class="button primary" href="https://github.com/abusuraihsakhri/manim-animation-skill/releases/latest/download/manim-animation-skill-portable.zip" download>
@@ -56,12 +56,23 @@
           </div>
           <a class="book-preview" href="https://www.amazon.com/Practical-Guide-Making-Mathematical-Animations-ebook/dp/B0HVC4TZKZ?th=1">
             <img src="assets/manim-book.jpg" width="1600" height="2560" alt="">
-            <span>Explore <span class="book-label">the book <svg aria-hidden="true"><use href="#open"/></svg></span></span>
+            <span class="book-copy"><strong>Manim guide</strong>Explore <span class="book-label">the book <svg aria-hidden="true"><use href="#open"/></svg></span></span>
             <span class="sr">A Practical Guide to Making Mathematical Animations with Manim on Amazon</span>
           </a>
         </div>
+        <div class="setup">
+          <p><strong>The starter ZIP includes</strong> the AI skill, six Python scripts, five font families, two example animations and a guide to 20 quality checks.</p>
+          <p>Unzip it and open the folder containing <code>README.md</code> in Codex or Claude Code. Paste the setup prompt there to install and check the tools.</p>
+          <div class="setup-tools">
+            <button class="copy" data-copy="setup-prompt" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy setup prompt</span></button>
+            <details>
+              <summary>View prompt</summary>
+              <p id="setup-prompt">Read manim-animation-skill/SKILL.md and its production guide. Set up the skill in this folder using an isolated Python environment. Check for Manim, FFmpeg, FFprobe and the tools for equations. Install missing dependencies, run the studio.py doctor check and tell me where to put my script and voiceover. Stop after setup.</p>
+            </details>
+          </div>
+        </div>
       </div>
-      <figure aria-label="Watch the maths examples">
+      <div class="examples">
         <div class="player">
           <video preload="metadata" muted playsinline controls poster="assets/slopes.jpg" src="assets/slopes.mp4" aria-label="Three tangents to a parabola have slopes of minus four, zero and four."></video>
           <div class="controls" hidden>
@@ -71,15 +82,20 @@
             <button class="full" aria-label="Enter fullscreen"><svg aria-hidden="true"><use href="#expand"/></svg></button>
           </div>
         </div>
-        <figcaption>
+        <div class="example-caption">
           <span class="clip-label" aria-live="polite"><span class="count">1 / 2</span><strong>Tangent slopes</strong></span>
           <div class="switch" hidden>
             <button aria-label="Previous example"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
             <button aria-label="Next example"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
           </div>
           <noscript><a href="assets/projection.mp4">Watch projection</a></noscript>
-        </figcaption>
-      </figure>
+        </div>
+        <a class="course-link" href="https://youtu.be/LQUbjR-_hHI">
+          <svg class="youtube" viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="2" width="30" height="20" rx="6" fill="#d82118"/><path d="M13 7v10l8-5z" fill="white"/></svg>
+          <span>Watch the full course on YouTube<small>The Math Behind AI — From Zero to Neural Networks</small></span>
+          <svg aria-hidden="true"><use href="#open"/></svg>
+        </a>
+      </div>
     </section>
 
     <section id="start" class="band" aria-labelledby="first">
@@ -87,17 +103,17 @@
         <h2 id="first">Make your first video</h2>
         <div class="guide">
           <ol>
-            <li><h3>Unzip the starter folder</h3>
-              <p>Open the extracted folder in a coding agent such as Codex or Claude Code. With the starter ZIP, you can skip plugin installation.</p></li>
+            <li><h3>Set up the skill once</h3>
+              <p>Use the <a href="#title">starter ZIP and setup prompt above</a>. Your agent will check the tools and may ask to install them. The first English recording also needs a speech model of about 360 MB.</p></li>
             <li><h3>Add your script and recording</h3>
               <p>Place <code>script.txt</code> and <code>voiceover.wav</code> beside the README. You can also use <code>voiceover.mp3</code>. For a first test, try 20–30 seconds of spoken English.</p></li>
-            <li><h3>Paste the prompt into your agent</h3>
+            <li><h3>Paste the video prompt into your agent</h3>
               <p>Let it set up the tools and build your preview. Check that the animation follows your voice, then finish the review with your agent.</p></li>
           </ol>
           <div class="guide-tools">
             <div class="snippet">
-              <div class="snippet-head"><h3>Starter prompt</h3><button class="copy" data-copy="prompt" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy prompt</span></button></div>
-              <p id="prompt">Read manim-animation-skill/SKILL.md. Set up the tools for me and use my script and voiceover to make an animated lesson in a new folder. Show me the preview, run the quality checks and tell me where to find the video, subtitles and chapters.</p>
+              <div class="snippet-head"><h3>Video prompt</h3><button class="copy" data-copy="prompt" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy prompt</span></button></div>
+              <p id="prompt">Use manim-animation-skill/SKILL.md and the environment we set up to turn my script and voiceover into an animated lesson in a new folder. Show me the preview, run the quality checks and tell me where to find the video, subtitles and chapters.</p>
             </div>
             <details>
               <summary>Need a sample script?</summary>
