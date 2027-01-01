@@ -68,16 +68,36 @@ nav a:hover, footer a:hover { color: var(--rust); }
 .primary { color: white; background: var(--rust); }
 .primary:hover { background: #963315; }
 .intro { container-type: inline-size; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-.buy { background: #ffdfb7; color: var(--ink); }
-.buy:hover { background: #ffbf7a; }
-@container (max-width: 425px) {
-  .hero-actions { gap: .55rem; }
+.hero-actions { display: flex; align-items: center; gap: clamp(1rem, 7cqi, 2.5rem); }
+.starter-download { flex: none; }
+.book-preview {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  font-size: .94rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.book-preview img { width: 68px; height: auto; flex: none; box-shadow: -3px 3px 0 #b0b8b4; }
+.book-label { white-space: nowrap; }
+.book-preview svg { width: 1em; height: 1em; vertical-align: -.15em; }
+.book-preview:hover, .book-preview:focus-visible { color: var(--rust); text-decoration: underline; }
+@container (max-width: 490px) {
+  .hero-actions { gap: 1.35rem; }
+  .book-preview { gap: .7rem; font-size: .88rem; }
+  .book-preview img { width: 60px; }
+  .book-preview > span:first-of-type { max-width: 6rem; }
+}
+@container (max-width: 430px) {
   .hero-actions .button { padding-inline: .85rem; font-size: .91rem; gap: .46rem; }
   .starter { display: none; }
 }
-@container (max-width: 326px) {
-  .hero-actions .button { padding-inline: .56rem; font-size: .84rem; gap: .35rem; }
+@container (max-width: 340px) {
+  .hero-actions { gap: 1rem; justify-content: space-between; }
+  .book-preview { flex-direction: column; gap: .48rem; font-size: .8rem; text-align: center; }
+  .book-preview img { width: 52px; }
+  .book-preview > span:first-of-type { max-width: none; }
 }
 .hero, .guide, .split { display: grid; grid-template-columns: 44% 51%; gap: 5%; }
 .hero { align-items: center; padding-block: clamp(64px, 6.25vw, 96px); }
